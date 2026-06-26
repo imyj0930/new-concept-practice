@@ -1,0 +1,529 @@
+:root {
+  --ink: #172033;
+  --muted: #647084;
+  --line: #d8dee9;
+  --panel: #f7f9fc;
+  --blue: #1f6feb;
+  --blue-soft: #eaf2ff;
+  --green: #138a56;
+  --paper: #ffffff;
+  --sidebar: #f7fbff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #eef2f7;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 20px 14px;
+  background: var(--sidebar);
+  border-right: 1px solid #d9e1ec;
+  overflow-y: auto;
+}
+
+.brand {
+  padding: 4px 8px 16px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.brand p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.lesson-nav {
+  display: grid;
+  gap: 8px;
+}
+
+.lesson-button {
+  width: 100%;
+  border: 1px solid #d6e1f0;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--ink);
+  padding: 10px 12px;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.lesson-button:hover {
+  background: #f2f7ff;
+}
+
+.lesson-button.active {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+  font-weight: 700;
+}
+
+.main-panel {
+  min-width: 0;
+  padding: 24px 18px 56px;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  margin: -24px -18px 22px;
+  background: rgba(238, 242, 247, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #d9e1ec;
+}
+
+.toolbar strong {
+  font-size: 15px;
+}
+
+.toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.image-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  padding: 6px 8px;
+  background: #fff;
+  border: 1px solid #d9e1ec;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.image-options label {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.image-options input {
+  margin: 0;
+}
+
+button,
+.download-link {
+  border: 1px solid #b8c7dc;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--ink);
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button.primary {
+  color: #fff;
+  background: var(--blue);
+  border-color: var(--blue);
+  font-weight: 700;
+}
+
+button:hover,
+.download-link:hover {
+  filter: brightness(0.97);
+}
+
+.hero,
+.lesson-box,
+.section,
+.preview {
+  background: var(--paper);
+  border: 1px solid #d9e1ec;
+  border-radius: 8px;
+}
+
+.hero {
+  padding: 28px 30px 26px;
+}
+
+.hero h2 {
+  margin: 0 0 8px;
+  font-size: 30px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.notice {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: #fff8e6;
+  border: 1px solid #f1d28a;
+  border-radius: 7px;
+  color: #5c4200;
+  font-size: 14px;
+}
+
+.lesson-box {
+  margin-top: 18px;
+  padding: 18px 20px;
+}
+
+.lesson-box-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.lesson-box h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.lesson-box-header h2 {
+  margin: 0;
+}
+
+.lesson-text {
+  padding: 12px 14px;
+  background: #f7fbff;
+  border: 1px solid #e4ebf5;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.lesson-text-line {
+  margin: 0;
+  padding: 2px 0;
+}
+
+.lesson-text-line + .lesson-text-line {
+  margin-top: 3px;
+}
+
+.lesson-text-heading {
+  margin: 0 0 7px;
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.lesson-text-scene {
+  margin: 0 0 7px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.lesson-speaker {
+  display: inline-block;
+  min-width: 92px;
+  color: #164f9f;
+  font-weight: 800;
+}
+
+.lesson-dialogue {
+  color: var(--ink);
+}
+
+.lesson-translation {
+  display: block;
+  margin: 2px 0 0 92px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.hide-translation .lesson-translation {
+  display: none;
+}
+
+.lesson-text-heading .lesson-translation,
+.lesson-text-scene .lesson-translation {
+  margin-left: 0;
+}
+
+.lesson-controls {
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  background: var(--paper);
+  border: 1px solid #d9e1ec;
+  border-radius: 8px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-button {
+  border: 1px solid #c7d5e8;
+  border-radius: 7px;
+  background: #fff;
+  padding: 8px 14px;
+  font-weight: 700;
+}
+
+.tab-button.active {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+}
+
+.topic-nav {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 20;
+  display: grid;
+  gap: 8px;
+  width: min(300px, calc(100vw - 36px));
+  max-height: 48vh;
+  overflow-y: auto;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #d9e1ec;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(23, 32, 51, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+.topic-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 4px 10px;
+  border: 1px solid #d6e1f0;
+  border-radius: 999px;
+  background: #f7fbff;
+  color: #164f9f;
+  font-size: 13px;
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.topic-link:hover {
+  background: #eaf2ff;
+}
+
+.section {
+  margin-top: 18px;
+  overflow: hidden;
+  scroll-margin-top: 78px;
+}
+
+.section-header {
+  padding: 16px 20px;
+  background: #f7fbff;
+  border-bottom: 1px solid #d9e1ec;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+.importance {
+  margin-top: 5px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.explanation {
+  padding: 14px 20px 4px;
+  background: #fff;
+}
+
+.explanation ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.questions {
+  padding: 0 20px 18px;
+}
+
+.question {
+  padding: 14px 0;
+  border-top: 1px solid #edf1f6;
+}
+
+.q-line {
+  display: grid;
+  grid-template-columns: 44px 90px 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.q-no {
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 26px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: #164f9f;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.prompt {
+  font-size: 16px;
+}
+
+.answer {
+  margin: 10px 0 0 144px;
+  padding: 10px 12px;
+  background: var(--panel);
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.answer strong {
+  color: var(--green);
+}
+
+.note {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.hide-answers .answer {
+  display: none;
+}
+
+.preview {
+  margin-top: 18px;
+  padding: 16px;
+  display: none;
+}
+
+.preview.visible {
+  display: block;
+}
+
+.preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.preview img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #d8dee9;
+  margin-top: 12px;
+  background: #fff;
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    height: auto;
+    border-right: 0;
+    border-bottom: 1px solid #d9e1ec;
+  }
+
+  .lesson-nav {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .main-panel {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero {
+    padding: 22px 18px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .q-line {
+    grid-template-columns: 42px 1fr;
+  }
+
+  .tag {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .prompt {
+    grid-column: 1 / -1;
+  }
+
+  .answer {
+    margin-left: 0;
+  }
+
+  .topic-nav {
+    right: 10px;
+    bottom: 10px;
+    width: min(240px, calc(100vw - 20px));
+    max-height: 38vh;
+  }
+
+  .topic-link {
+    font-size: 12px;
+  }
+}
