@@ -124,10 +124,11 @@
     const lines = worksheet.lessonText || worksheet.lessonLines || [];
     const translations = worksheet.lessonTranslations || [];
     els.lessonLines.innerHTML = "";
-    els.lessonBox.style.display = lines.length ? "" : "none";
+    els.lessonBox.style.display = lines.length || (worksheet.lessonImages || []).length ? "" : "none";
     els.lessonBox.classList.toggle("hide-translation", !translationsVisible);
     els.toggleTranslation.textContent = translationsVisible ? "隐藏中文翻译" : "显示中文翻译";
     els.toggleTranslation.style.display = translations.length ? "" : "none";
+    renderLessonImages(worksheet);
     lines.forEach((line, index) => {
       const row = document.createElement("p");
       const parsed = parseLessonLine(line, index);
@@ -152,6 +153,29 @@
       }
       els.lessonLines.appendChild(row);
     });
+  }
+
+  function renderLessonImages(worksheet) {
+    const images = worksheet.lessonImages || [];
+    if (!images.length) return;
+    const gallery = document.createElement("div");
+    gallery.className = "lesson-image-gallery";
+    images.forEach((item) => {
+      const figure = document.createElement("figure");
+      figure.className = "lesson-image-card";
+      const img = document.createElement("img");
+      img.src = item.src;
+      img.alt = item.alt || item.title || "课文配图";
+      img.loading = "lazy";
+      figure.appendChild(img);
+      if (item.title) {
+        const caption = document.createElement("figcaption");
+        caption.textContent = item.title;
+        figure.appendChild(caption);
+      }
+      gallery.appendChild(figure);
+    });
+    els.lessonLines.appendChild(gallery);
   }
 
   function toggleTranslation() {

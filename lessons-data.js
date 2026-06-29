@@ -1122,5 +1122,356 @@ window.NEW_CONCEPT_LESSONS = [
         }
       ]
     }
+  },
+  {
+    id: "lesson9-10",
+    menuTitle: "Lesson 9-10",
+    imageBase: "new-concept-lesson9-10",
+    data: {
+      title: "新概念英语第一册 Lesson 9-10 专题练习",
+      subtitle: "刚接触英语 | 重点：How are you, How is/How's, I'm/He's/She's, And you, too, Look at, he/she + 形容词",
+      footer: "Name: ____________________    Date: ____________________",
+      lessonImages: [
+        {
+          title: "Lesson 9 教材原页 1",
+          src: "assets/lesson9-10/pages/lesson9-page-1.png",
+          alt: "Lesson 9 How are you today textbook page 1"
+        },
+        {
+          title: "Lesson 9 教材原页 2",
+          src: "assets/lesson9-10/pages/lesson9-page-2.png",
+          alt: "Lesson 9 How are you today textbook page 2"
+        },
+        {
+          title: "Lesson 10 教材原页 1",
+          src: "assets/lesson9-10/pages/lesson10-page-1.png",
+          alt: "Lesson 10 Look at textbook page 1"
+        },
+        {
+          title: "Lesson 10 教材原页 2",
+          src: "assets/lesson9-10/pages/lesson10-page-2.png",
+          alt: "Lesson 10 Look at textbook page 2"
+        }
+      ],
+      lessonText: [
+        "Lesson 9-10 How are you today? / Look at...",
+        "STEVEN: Hello, Helen.",
+        "HELEN: Hi, Steven.",
+        "STEVEN: How are you today?",
+        "HELEN: I'm very well, thank you. And you?",
+        "STEVEN: I'm fine, thanks.",
+        "STEVEN: How is Tony?",
+        "HELEN: He's fine, thanks. How's Emma?",
+        "STEVEN: She's very well, too, Helen.",
+        "STEVEN: Goodbye, Helen. Nice to see you.",
+        "HELEN: Nice to see you, too, Steven. Goodbye.",
+        "Lesson 10 pattern: Look at that man! He is fat.",
+        "Look at that woman! She is thin.",
+        "Look at that policeman! He is tall.",
+        "Look at that policewoman! She is short.",
+        "Look at that mechanic! He is dirty.",
+        "Look at that nurse! She is clean.",
+        "Look at Steven! He is hot.",
+        "Look at Emma! She is cold.",
+        "Look at that milkman! He is old.",
+        "Look at that air hostess! She is young.",
+        "Look at that hairdresser! She is busy.",
+        "Look at that housewife! She is lazy."
+      ],
+      lessonTranslations: [
+        "第 9-10 课：你今天好吗？/ 看……",
+        "史蒂文：你好，海伦。",
+        "海伦：你好，史蒂文。",
+        "史蒂文：你今天好吗？",
+        "海伦：我很好，谢谢。你呢？",
+        "史蒂文：我很好，谢谢。",
+        "史蒂文：托尼好吗？",
+        "海伦：他很好，谢谢。埃玛好吗？",
+        "史蒂文：她也很好，海伦。",
+        "史蒂文：再见，海伦。见到你很高兴。",
+        "海伦：见到你我也很高兴，史蒂文。再见。",
+        "第 10 课句型：看那个男人！他很胖。",
+        "看那个女人！她很瘦。",
+        "看那个男警察！他很高。",
+        "看那个女警察！她很矮。",
+        "看那个机械师！他很脏。",
+        "看那个护士！她很干净。",
+        "看史蒂文！他很热。",
+        "看埃玛！她很冷。",
+        "看那个送牛奶的人！他很老。",
+        "看那个空姐！她很年轻。",
+        "看那个理发师！他很忙。",
+        "看那个家庭主妇！她很懒。"
+      ],
+      sections: [
+        {
+          title: "专题一：问候 How are you today?",
+          importance: "常用程度：很高。见面寒暄、询问身体状态时最常用。",
+          explanation: [
+            "How are you? / How are you today? 用来问候对方身体或近况。",
+            "回答自己时用 I am / I'm：I'm very well, thank you. / I'm fine, thanks.",
+            "very 放在 well 前，表示程度：very well = 很好。",
+            "初学阶段先掌握自然回答：I'm fine, thanks. 或 I'm very well, thank you.",
+            "How are you? 不是问名字、国籍或职业，而是问状态。"
+          ],
+          questions: [
+            { type: "中译英", prompt: "你好吗？", answer: "How are you?", note: "最常用的问候句。" },
+            { type: "中译英", prompt: "你今天好吗？", answer: "How are you today?", note: "today 放在句末，表示今天。" },
+            { type: "中译英", prompt: "我很好，谢谢。", answer: "I'm fine, thanks. / I'm very well, thank you.", note: "两种回答都自然。" },
+            { type: "中译英", prompt: "我非常好，谢谢你。", answer: "I'm very well, thank you.", note: "very well 表示身体或状态很好。" },
+            { type: "中译英", prompt: "我很好，谢谢。你呢？", answer: "I'm fine, thanks. And you?", note: "And you? 用来反问对方。" },
+            { type: "场景题", prompt: "早上见到 Helen，想问她今天好吗，怎么说？", answer: "How are you today?", note: "见面寒暄用 How are you today?" },
+            { type: "场景题", prompt: "别人问 How are you today? 你想回答“我很好，谢谢。”", answer: "I'm fine, thanks.", note: "thanks 比 thank you 更口语。" },
+            { type: "场景题", prompt: "老师问你 How are you? 你想回答“我非常好，谢谢。”", answer: "I'm very well, thank you.", note: "well 在这里表示身体好、状态好。" },
+            { type: "区别题", prompt: "How are you? 是问名字还是问状态？", answer: "It asks about condition / health.", note: "问名字用 What's your name?" },
+            { type: "区别题", prompt: "How are you today? 和 What nationality are you? 哪个是问候？", answer: "How are you today?", note: "nationality 是国籍。" },
+            { type: "区别题", prompt: "I fine. 对吗？请改正。", answer: "No. I'm fine.", note: "fine 前需要 be 动词 am。" },
+            { type: "区别题", prompt: "I'm very fine. 和 I'm very well. 哪个更像本课表达？", answer: "I'm very well.", note: "本课固定练习 very well。" },
+            { type: "知识点", prompt: "I'm 是哪两个词的缩写？", answer: "I am.", note: "I'm fine = I am fine。" },
+            { type: "知识点", prompt: "How are you today? 中 today 的意思是什么？", answer: "今天。", note: "today 常放在句尾。" },
+            { type: "综合题", prompt: "写一个两句对话：A 问“你今天好吗？”B 回答“我很好，谢谢。”", answer: "A: How are you today? B: I'm fine, thanks.", note: "问句和回答要搭配。" }
+          ]
+        },
+        {
+          title: "专题二：询问他人 How is...? / How's...?",
+          importance: "常用程度：很高。聊天时经常问第三个人好不好。",
+          explanation: [
+            "问对方用 How are you?；问第三个人用 How is + 人名?",
+            "How is Tony? = How's Tony? How is Emma? = How's Emma?",
+            "男性通常用 he 回答：He's fine. 女性通常用 she 回答：She's very well.",
+            "He's = He is；She's = She is。",
+            "人名也可以直接回答：Tony is fine. 但日常更常用 He's fine."
+          ],
+          questions: [
+            { type: "中译英", prompt: "托尼好吗？", answer: "How is Tony? / How's Tony?", note: "Tony 是第三人称单数，用 is。" },
+            { type: "中译英", prompt: "埃玛好吗？", answer: "How is Emma? / How's Emma?", note: "Emma 是女生名，回答可用 she。" },
+            { type: "中译英", prompt: "他很好，谢谢。", answer: "He's fine, thanks.", note: "He's = He is。" },
+            { type: "中译英", prompt: "她也非常好。", answer: "She's very well, too.", note: "too 放在句末，表示也。" },
+            { type: "中译英", prompt: "史蒂文好吗？", answer: "How is Steven? / How's Steven?", note: "Steven 是男生名，回答可用 he。" },
+            { type: "中译英", prompt: "海伦好吗？", answer: "How is Helen? / How's Helen?", note: "Helen 是女生名，回答可用 she。" },
+            { type: "场景题", prompt: "你见到 Helen，想问 Tony 好不好，怎么问？", answer: "How is Tony?", note: "问不在场的第三个人。" },
+            { type: "场景题", prompt: "别人问 How's Emma? 你想说“她非常好，谢谢。”", answer: "She's very well, thank you.", note: "Emma 用 she 代替。" },
+            { type: "场景题", prompt: "别人问 How's Steven? 你想说“他很好，谢谢。”", answer: "He's fine, thanks.", note: "Steven 用 he 代替。" },
+            { type: "区别题", prompt: "How are Tony? 和 How is Tony? 哪个对？", answer: "How is Tony?", note: "Tony 是第三人称单数，用 is。" },
+            { type: "区别题", prompt: "How's Emma? 和 How is Emma? 意思一样吗？", answer: "Yes.", note: "How's = How is。" },
+            { type: "区别题", prompt: "Helen is a girl. 回答 Helen 好不好时用 he 还是 she？", answer: "she.", note: "女生用 she。" },
+            { type: "区别题", prompt: "Tony is a boy. 回答 Tony 好不好时用 he 还是 she？", answer: "he.", note: "男生用 he。" },
+            { type: "知识点", prompt: "He's 是哪两个词的缩写？", answer: "He is.", note: "He's fine = He is fine。" },
+            { type: "知识点", prompt: "She's 是哪两个词的缩写？", answer: "She is.", note: "She's very well = She is very well。" },
+            { type: "综合题", prompt: "写一组问答：A 问 Emma 好吗？B 回答她很好。", answer: "A: How's Emma? B: She's fine.", note: "问第三人称用 How's + 人名。" }
+          ]
+        },
+        {
+          title: "专题三：And you? / too / thanks / thank you",
+          importance: "常用程度：很高。让问候听起来自然、有来有回。",
+          explanation: [
+            "And you? = And how are you? 用来反问“你呢？”",
+            "too 表示“也”，通常放在句末：Nice to see you, too.",
+            "thank you 比较完整；thanks 更口语，二者都表示谢谢。",
+            "不能说 thanks you。要么说 thanks，要么说 thank you。",
+            "回答问候后反问对方，会让对话更礼貌自然。"
+          ],
+          questions: [
+            { type: "中译英", prompt: "你呢？", answer: "And you?", note: "反问对方时使用。" },
+            { type: "中译英", prompt: "谢谢。", answer: "Thanks. / Thank you.", note: "两种都可以。" },
+            { type: "中译英", prompt: "我也很好。", answer: "I'm fine, too. / I'm very well, too.", note: "too 通常放句末。" },
+            { type: "中译英", prompt: "他也很好。", answer: "He's fine, too.", note: "he 用 is，缩写 He's。" },
+            { type: "中译英", prompt: "她也非常好。", answer: "She's very well, too.", note: "too 表示“也”。" },
+            { type: "场景题", prompt: "别人问候你，你回答后想反问“你呢？”", answer: "And you?", note: "简短自然。" },
+            { type: "场景题", prompt: "Helen 说 I'm very well, thank you. 她想反问 Steven，后面可加什么？", answer: "And you?", note: "课文原句结构。" },
+            { type: "场景题", prompt: "你想说“谢谢”，但更口语一点，用哪个词？", answer: "Thanks.", note: "thanks 是口语表达。" },
+            { type: "区别题", prompt: "thanks you 对吗？请改正。", answer: "No. Say thanks or thank you.", note: "thanks 后面不加 you。" },
+            { type: "区别题", prompt: "She's too very well. 对吗？请改正。", answer: "No. She's very well, too.", note: "too 表示也，常放句末。" },
+            { type: "区别题", prompt: "And you? 是重新问 What's your job? 吗？", answer: "No. It means And how are you?", note: "跟随前面的问候语境。" },
+            { type: "知识点", prompt: "too 在 Nice to see you, too. 里是什么意思？", answer: "也。", note: "表示我也很高兴见到你。" },
+            { type: "综合题", prompt: "补全对话：A: How are you? B: I'm fine, thanks. ______?", answer: "And you?", note: "回答后反问对方。" }
+          ]
+        },
+        {
+          title: "专题四：Nice to see you. / Goodbye.",
+          importance: "常用程度：高。见面、分别时的礼貌表达。",
+          explanation: [
+            "Nice to see you. 表示“见到你很高兴”。常用于见到认识的人。",
+            "Nice to meet you. 更强调第一次见面“认识你很高兴”。",
+            "Goodbye. / Bye. 都表示再见，Goodbye 更完整。",
+            "Nice to see you, too. 表示“见到你我也很高兴”。",
+            "too 放在句末，逗号可帮助停顿：Nice to see you, too."
+          ],
+          questions: [
+            { type: "中译英", prompt: "见到你很高兴。", answer: "Nice to see you.", note: "用于见到认识的人很自然。" },
+            { type: "中译英", prompt: "见到你我也很高兴。", answer: "Nice to see you, too.", note: "too 表示“也”。" },
+            { type: "中译英", prompt: "再见，海伦。", answer: "Goodbye, Helen.", note: "称呼语可放在 Goodbye 后。" },
+            { type: "中译英", prompt: "再见，史蒂文。", answer: "Goodbye, Steven.", note: "人名首字母大写。" },
+            { type: "场景题", prompt: "和认识的同学打完招呼，想说“见到你很高兴。”", answer: "Nice to see you.", note: "see 强调再次见到。" },
+            { type: "场景题", prompt: "对方说 Nice to see you. 你也想礼貌回应。", answer: "Nice to see you, too.", note: "too 放句末。" },
+            { type: "场景题", prompt: "离开教室时，你对 Helen 说再见。", answer: "Goodbye, Helen.", note: "Goodbye 是完整再见表达。" },
+            { type: "区别题", prompt: "Nice to see you. 和 Nice to meet you. 哪个更适合见到熟人？", answer: "Nice to see you.", note: "meet 更常用于初次见面。" },
+            { type: "区别题", prompt: "Goodbye 和 Bye 意思一样吗？", answer: "Yes.", note: "Goodbye 更完整，Bye 更口语。" },
+            { type: "综合题", prompt: "写一句分别时的话：再见，Tom。见到你很高兴。", answer: "Goodbye, Tom. Nice to see you.", note: "两句都可以用于分别时。" }
+          ]
+        },
+        {
+          title: "专题五：Look at... / Look at that...",
+          importance: "常用程度：很高。课堂、生活中让别人看某人或某物时常用。",
+          explanation: [
+            "Look at + 人/物，表示“看……”。",
+            "at 不能丢：Look at that man. 不说 Look that man.",
+            "that + 单数名词：that man, that woman, that nurse。",
+            "指眼前更近的人或物可用 this；指较远或特别指出的用 that。",
+            "Look at that man! He is fat. 是 Lesson 10 的核心句型。真实交流中描述别人外貌要注意礼貌。"
+          ],
+          questions: [
+            { type: "中译英", prompt: "看那个男人！", answer: "Look at that man!", note: "look at 后接人或物。" },
+            { type: "中译英", prompt: "看那个女人！", answer: "Look at that woman!", note: "woman 是女人，单数。" },
+            { type: "中译英", prompt: "看那个男警察！", answer: "Look at that policeman!", note: "policeman 是男警察。" },
+            { type: "中译英", prompt: "看那个女警察！", answer: "Look at that policewoman!", note: "policewoman 是女警察。" },
+            { type: "中译英", prompt: "看那个护士！", answer: "Look at that nurse!", note: "nurse 可以指护士。" },
+            { type: "中译英", prompt: "看那个机械师！", answer: "Look at that mechanic!", note: "mechanic = 机械师。" },
+            { type: "中译英", prompt: "看史蒂文！", answer: "Look at Steven!", note: "人名前不用 that。" },
+            { type: "中译英", prompt: "看埃玛！", answer: "Look at Emma!", note: "人名首字母大写。" },
+            { type: "场景题", prompt: "你指着远处的一位空姐，让朋友看她。", answer: "Look at that air hostess!", note: "air hostess 前有 that，不需要 an。" },
+            { type: "场景题", prompt: "你指着那位理发师，让同学看。", answer: "Look at that hairdresser!", note: "hairdresser = 理发师。" },
+            { type: "场景题", prompt: "你在课堂上指着图片里的送牛奶的人。", answer: "Look at that milkman!", note: "milkman = 送牛奶的人。" },
+            { type: "区别题", prompt: "Look that woman. 对吗？请改正。", answer: "No. Look at that woman.", note: "look at 是固定搭配。" },
+            { type: "区别题", prompt: "Look at that Steven. 对吗？", answer: "No. Look at Steven.", note: "人名前一般不加 that。" },
+            { type: "区别题", prompt: "that man 和 that woman 哪个表示男人？", answer: "that man.", note: "man = 男人；woman = 女人。" },
+            { type: "知识点", prompt: "Look at... 中 at 可以省略吗？", answer: "No.", note: "look at 才表示看某人/某物。" },
+            { type: "综合题", prompt: "写一句：看那个家庭主妇！", answer: "Look at that housewife!", note: "housewife = 家庭主妇。" }
+          ]
+        },
+        {
+          title: "专题六：He / She + is + 形容词",
+          importance: "常用程度：很高。描述一个人的状态、外貌、年龄和忙闲时必须掌握。",
+          explanation: [
+            "描述男生或男性职业人物：He is + 形容词。He is tall.",
+            "描述女生或女性职业人物：She is + 形容词。She is short.",
+            "He is 可以缩写为 He's；She is 可以缩写为 She's。",
+            "形容词在 be 动词后作表语：He is busy. She is clean.",
+            "不要在形容词前乱加 a/an：He is tall. 不说 He is a tall."
+          ],
+          questions: [
+            { type: "中译英", prompt: "他很胖。", answer: "He is fat. / He's fat.", note: "he 用 is。" },
+            { type: "中译英", prompt: "她很瘦。", answer: "She is thin. / She's thin.", note: "she 用 is。" },
+            { type: "中译英", prompt: "他很高。", answer: "He is tall. / He's tall.", note: "tall = 高的。" },
+            { type: "中译英", prompt: "她很矮。", answer: "She is short. / She's short.", note: "short 可表示矮的。" },
+            { type: "中译英", prompt: "他很脏。", answer: "He is dirty. / He's dirty.", note: "dirty = 脏的。" },
+            { type: "中译英", prompt: "她很干净。", answer: "She is clean. / She's clean.", note: "clean = 干净的。" },
+            { type: "中译英", prompt: "他很热。", answer: "He is hot. / He's hot.", note: "本课按“觉得热”练习。" },
+            { type: "中译英", prompt: "她很冷。", answer: "She is cold. / She's cold.", note: "cold = 冷的。" },
+            { type: "中译英", prompt: "他很老。", answer: "He is old. / He's old.", note: "old 描述年龄大。" },
+            { type: "中译英", prompt: "她很年轻。", answer: "She is young. / She's young.", note: "young = 年轻的。" },
+            { type: "中译英", prompt: "他很忙。", answer: "He is busy. / He's busy.", note: "busy = 忙的。" },
+            { type: "中译英", prompt: "她很懒。", answer: "She is lazy. / She's lazy.", note: "lazy = 懒的。" },
+            { type: "场景题", prompt: "图片里是一个很高的男警察。用一句话描述他。", answer: "He is tall.", note: "policeman 是男性，用 he。" },
+            { type: "场景题", prompt: "图片里是一个很矮的女警察。用一句话描述她。", answer: "She is short.", note: "policewoman 是女性，用 she。" },
+            { type: "区别题", prompt: "He tall. 对吗？请改正。", answer: "No. He is tall.", note: "形容词前需要 be 动词。" },
+            { type: "区别题", prompt: "She is a clean. 对吗？请改正。", answer: "No. She is clean.", note: "clean 是形容词，前面不加 a。" },
+            { type: "知识点", prompt: "He's fat. 中 He's 是什么的缩写？", answer: "He is.", note: "He is + 形容词。" },
+            { type: "知识点", prompt: "She's thin. 中 She's 是什么的缩写？", answer: "She is.", note: "She is + 形容词。" }
+          ]
+        },
+        {
+          title: "专题七：人物描述综合 Look at... He/She is...",
+          importance: "常用程度：很高。把“看某人”和“描述某人”合成完整表达。",
+          explanation: [
+            "完整句型：Look at + 人/物! He/She is + 形容词。",
+            "先判断人物性别或代词，再选择 he 或 she。",
+            "职业词前有 that 时，不再加 a/an：that nurse, that mechanic。",
+            "描述状态时用 is：He is busy. She is lazy.",
+            "课堂练习可以直接描述图片；真实生活评价别人外貌时要注意礼貌。"
+          ],
+          questions: [
+            { type: "中译英", prompt: "看那个男人！他很胖。", answer: "Look at that man! He is fat.", note: "man 用 he。" },
+            { type: "中译英", prompt: "看那个女人！她很瘦。", answer: "Look at that woman! She is thin.", note: "woman 用 she。" },
+            { type: "中译英", prompt: "看那个男警察！他很高。", answer: "Look at that policeman! He is tall.", note: "policeman 用 he。" },
+            { type: "中译英", prompt: "看那个女警察！她很矮。", answer: "Look at that policewoman! She is short.", note: "policewoman 用 she。" },
+            { type: "中译英", prompt: "看那个机械师！他很脏。", answer: "Look at that mechanic! He is dirty.", note: "mechanic 在本课图片中用 he。" },
+            { type: "中译英", prompt: "看那个护士！她很干净。", answer: "Look at that nurse! She is clean.", note: "nurse 在本课图片中用 she。" },
+            { type: "中译英", prompt: "看史蒂文！他很热。", answer: "Look at Steven! He is hot.", note: "Steven 用 he。" },
+            { type: "中译英", prompt: "看埃玛！她很冷。", answer: "Look at Emma! She is cold.", note: "Emma 用 she。" },
+            { type: "中译英", prompt: "看那个送牛奶的人！他很老。", answer: "Look at that milkman! He is old.", note: "milkman 用 he。" },
+            { type: "中译英", prompt: "看那个空姐！她很年轻。", answer: "Look at that air hostess! She is young.", note: "air hostess 用 she。" },
+            { type: "中译英", prompt: "看那个理发师！他很忙。", answer: "Look at that hairdresser! He is busy.", note: "本课图片里 hairdresser 用 he。" },
+            { type: "中译英", prompt: "看那个家庭主妇！她很懒。", answer: "Look at that housewife! She is lazy.", note: "housewife 用 she。" },
+            { type: "场景题", prompt: "看到图片里的 Helen 状态很好。写一句描述。", answer: "Look at Helen! She is very well.", note: "Helen 是女生名。" },
+            { type: "场景题", prompt: "看到图片里的 Tony 状态很好。写一句描述。", answer: "Look at Tony! He is fine.", note: "Tony 是男生名。" },
+            { type: "区别题", prompt: "Look at that nurse! He is clean. 如果护士是女性，哪处要改？", answer: "Change He to She.", note: "女性用 she。" },
+            { type: "区别题", prompt: "Look at that policeman! She is tall. 哪处不自然？", answer: "Use He is tall.", note: "policeman 是男警察。" },
+            { type: "知识点", prompt: "合成句型 Look at that woman! She is thin. 中，She 指代谁？", answer: "that woman.", note: "she 替代前面的 woman。" },
+            { type: "综合题", prompt: "根据提示造句：air hostess / young。", answer: "Look at that air hostess! She is young.", note: "先 Look at，再描述。" }
+          ]
+        },
+        {
+          title: "专题八：Lesson 9 问候词汇（中文写英文）",
+          importance: "常用程度：高。先掌握 Lesson 9 的问候、状态和告别词。",
+          explanation: [
+            "题目给中文，学生写英文单词或固定表达。",
+            "hello 和 hi 都可表示你好；hi 更口语。",
+            "well 和 fine 都可用于回答身体或状态好。",
+            "thanks = thank you，但不要写成 thanks you。",
+            "goodbye, bye, see you 都和告别有关，Lesson 9 先掌握 goodbye 和 see。"
+          ],
+          questions: [
+            { type: "词汇题", prompt: "你好；喂（表示问候）。", answer: "hello", note: "句首常大写 Hello。" },
+            { type: "词汇题", prompt: "嗨；你好。", answer: "hi", note: "Hi 比 Hello 更口语。" },
+            { type: "词汇题", prompt: "怎样；如何。", answer: "how", note: "How are you?" },
+            { type: "词汇题", prompt: "今天。", answer: "today", note: "How are you today?" },
+            { type: "词汇题", prompt: "身体好；状态好。", answer: "well", note: "I'm very well." },
+            { type: "词汇题", prompt: "好；身体不错。", answer: "fine", note: "I'm fine." },
+            { type: "词汇题", prompt: "谢谢（口语）。", answer: "thanks", note: "不能写 thanks you。" },
+            { type: "词汇题", prompt: "谢谢你。", answer: "thank you", note: "完整表达。" },
+            { type: "词汇题", prompt: "再见。", answer: "goodbye", note: "也可写 good-bye。" },
+            { type: "词汇题", prompt: "见；看见。", answer: "see", note: "Nice to see you." },
+            { type: "词汇题", prompt: "也。", answer: "too", note: "Nice to see you, too." },
+            { type: "词汇题", prompt: "你呢？", answer: "And you?", note: "问候后反问对方。" },
+            { type: "词汇题", prompt: "见到你很高兴。", answer: "Nice to see you.", note: "固定礼貌表达。" },
+            { type: "词汇题", prompt: "我很好。", answer: "I'm fine. / I'm very well.", note: "I'm = I am。" },
+            { type: "词汇题", prompt: "他很好。", answer: "He's fine.", note: "He's = He is。" },
+            { type: "词汇题", prompt: "她非常好。", answer: "She's very well.", note: "She's = She is。" }
+          ]
+        },
+        {
+          title: "专题九：Lesson 10 描述词汇与反义词",
+          importance: "常用程度：很高。Lesson 10 的核心是人物词、职业词和基础形容词。",
+          explanation: [
+            "man/woman 表示男人/女人；policeman/policewoman 表示男警察/女警察。",
+            "fat/thin, tall/short, dirty/clean, hot/cold, old/young, busy/lazy 都是常见反义词组。",
+            "形容词描述状态时放在 be 动词后：He is tall. She is clean.",
+            "真实交流中描述别人胖瘦要注意礼貌；课堂里按教材词练句型。",
+            "职业词和人物词要注意拼写：mechanic, hairdresser, housewife, air hostess。"
+          ],
+          questions: [
+            { type: "词汇题", prompt: "看……", answer: "look at", note: "look at + 人/物。" },
+            { type: "词汇题", prompt: "那个。", answer: "that", note: "that man = 那个男人。" },
+            { type: "词汇题", prompt: "男人。", answer: "man", note: "复数是 men，后面再学。" },
+            { type: "词汇题", prompt: "女人。", answer: "woman", note: "注意拼写 woman。" },
+            { type: "词汇题", prompt: "男警察。", answer: "policeman", note: "police + man。" },
+            { type: "词汇题", prompt: "女警察。", answer: "policewoman", note: "police + woman。" },
+            { type: "词汇题", prompt: "机械师。", answer: "mechanic", note: "a mechanic。" },
+            { type: "词汇题", prompt: "护士。", answer: "nurse", note: "a nurse。" },
+            { type: "词汇题", prompt: "送牛奶的人。", answer: "milkman", note: "a milkman。" },
+            { type: "词汇题", prompt: "空姐。", answer: "air hostess", note: "an air hostess。" },
+            { type: "词汇题", prompt: "理发师。", answer: "hairdresser", note: "a hairdresser。" },
+            { type: "词汇题", prompt: "家庭主妇。", answer: "housewife", note: "a housewife。" },
+            { type: "词汇题", prompt: "胖的。", answer: "fat", note: "反义词 thin。" },
+            { type: "词汇题", prompt: "瘦的。", answer: "thin", note: "反义词 fat。" },
+            { type: "词汇题", prompt: "高的。", answer: "tall", note: "描述身高。" },
+            { type: "词汇题", prompt: "矮的；短的。", answer: "short", note: "本课表示矮的。" },
+            { type: "词汇题", prompt: "脏的。", answer: "dirty", note: "反义词 clean。" },
+            { type: "词汇题", prompt: "干净的。", answer: "clean", note: "反义词 dirty。" },
+            { type: "词汇题", prompt: "热的。", answer: "hot", note: "反义词 cold。" },
+            { type: "词汇题", prompt: "冷的。", answer: "cold", note: "反义词 hot。" },
+            { type: "词汇题", prompt: "老的；年纪大的。", answer: "old", note: "反义词 young。" },
+            { type: "词汇题", prompt: "年轻的。", answer: "young", note: "反义词 old。" },
+            { type: "词汇题", prompt: "忙的。", answer: "busy", note: "反义词 lazy。" },
+            { type: "词汇题", prompt: "懒的。", answer: "lazy", note: "反义词 busy。" },
+            { type: "区别题", prompt: "fat 的反义词是什么？", answer: "thin.", note: "胖/瘦是一组反义词。" },
+            { type: "区别题", prompt: "dirty 的反义词是什么？", answer: "clean.", note: "脏/干净是一组反义词。" },
+            { type: "区别题", prompt: "old 的反义词是什么？", answer: "young.", note: "老/年轻是一组反义词。" },
+            { type: "区别题", prompt: "busy 的反义词是什么？", answer: "lazy.", note: "忙/懒是一组反义词。" }
+          ]
+        }
+      ]
+    }
   }
 ];
