@@ -6,6 +6,7 @@
   ];
 
   let activeLesson = lessons[0] || null;
+  let activeTab = "lesson";
   let activeType = "grammar";
   let answersVisible = true;
   let translationsVisible = false;
@@ -13,6 +14,7 @@
   const els = {
     lessonNav: document.getElementById("lessonNav"),
     toolbarTitle: document.getElementById("toolbarTitle"),
+    mainTabs: document.getElementById("mainTabs"),
     toggleAnswers: document.getElementById("toggleAnswers"),
     generateImages: document.getElementById("generateImages"),
     genPractice: document.getElementById("genPractice"),
@@ -23,7 +25,7 @@
     lessonBox: document.getElementById("lessonBox"),
     lessonLines: document.getElementById("lessonLines"),
     toggleTranslation: document.getElementById("toggleTranslation"),
-    practiceTabs: document.getElementById("practiceTabs"),
+    practicePanel: document.getElementById("practicePanel"),
     topicNav: document.getElementById("topicNav"),
     content: document.getElementById("content"),
     preview: document.getElementById("preview"),
@@ -36,8 +38,11 @@
     const hashState = parseHash();
     const hashLesson = lessons.find((lesson) => lesson.id === hashState.lessonId);
     if (hashLesson) activeLesson = hashLesson;
-    if (hashState.type && practiceTypes.some((type) => type.id === hashState.type)) {
-      activeType = hashState.type;
+    if (hashState.tab === "lesson") {
+      activeTab = "lesson";
+    } else if (hashState.tab && practiceTypes.some((type) => type.id === hashState.tab)) {
+      activeTab = hashState.tab;
+      activeType = hashState.tab;
     }
     renderLesson();
     els.toggleAnswers.addEventListener("click", toggleAnswers);
@@ -48,12 +53,12 @@
 
   function parseHash() {
     const raw = decodeURIComponent(window.location.hash.replace(/^#/, ""));
-    const [lessonId, type] = raw.split("/");
-    return { lessonId, type };
+    const [lessonId, tab] = raw.split("/");
+    return { lessonId, tab };
   }
 
   function setHash() {
-    const next = `${activeLesson.id}/${activeType}`;
+    const next = `${activeLesson.id}/${activeTab === "lesson" ? "lesson" : activeType}`;
     if (decodeURIComponent(window.location.hash.replace(/^#/, "")) !== next) {
       window.location.hash = next;
     }
@@ -68,11 +73,52 @@
       answersVisible = true;
       changed = true;
     }
-    if (hashState.type && practiceTypes.some((type) => type.id === hashState.type) && hashState.type !== activeType) {
-      activeType = hashState.type;
+    if (hashState.tab === "lesson" && activeTab !== "lesson") {
+      activeTab = "lesson";
       changed = true;
+    } else if (hashState.tab && practiceTypes.some((type) => type.id === hashState.tab)) {
+      if (hashState.tab !== activeTab || hashState.tab !== activeType) {
+        activeTab = hashState.tab;
+        activeType = hashState.tab;
+        changed = true;
+      }
     }
     if (changed) renderLesson();
+  }
+
+  function isPracticeTab(tab) {
+    return practiceTypes.some((type) => type.id === tab);
+  }
+
+  function hasLessonContent(worksheet) {
+    return Boolean((worksheet.lessonText || worksheet.lessonLines || []).length || (worksheet.lessonImages || []).length);
+  }
+
+  function getDefaultTabForLesson(lesson) {
+    if (hasLessonContent(lesson.data)) return "lesson";
+    return getDefaultTypeForLesson(lesson);
+  }
+
+  function ensureActiveTab(worksheet) {
+    if (activeTab === "lesson") {
+      if (!hasLessonContent(worksheet)) {
+        activeType = getDefaultTypeForLesson(activeLesson);
+        activeTab = activeType;
+      }
+      return;
+    }
+
+    if (!isPracticeTab(activeTab)) {
+      activeTab = getDefaultTabForLesson(activeLesson);
+    }
+
+    if (isPracticeTab(activeTab)) {
+      activeType = activeTab;
+      if (!getSectionsForType(worksheet, activeType).length) {
+        activeType = getDefaultTypeForLesson(activeLesson);
+        activeTab = getSectionsForType(worksheet, activeType).length ? activeType : getDefaultTabForLesson(activeLesson);
+      }
+    }
   }
 
   function renderLessonNav() {
@@ -86,6 +132,7 @@
       button.addEventListener("click", () => {
         activeLesson = lesson;
         activeType = getDefaultTypeForLesson(lesson);
+        activeTab = getDefaultTabForLesson(lesson);
         answersVisible = true;
         setHash();
         renderLesson();
@@ -96,15 +143,15 @@
 
   function getDefaultTypeForLesson(lesson) {
     const counts = getTypeCounts(lesson.data);
-    return counts.grammar > 0 ? "grammar" : "vocab";
+    if (counts.grammar > 0) return "grammar";
+    if (counts.vocab > 0) return "vocab";
+    return "grammar";
   }
 
   function renderLesson() {
     if (!activeLesson) return;
     const worksheet = activeLesson.data;
-    if (!getSectionsForType(worksheet, activeType).length) {
-      activeType = getDefaultTypeForLesson(activeLesson);
-    }
+    ensureActiveTab(worksheet);
 
     document.body.classList.toggle("hide-answers", !answersVisible);
     els.toggleAnswers.textContent = answersVisible ? "隐藏网页答案" : "显示网页答案";
@@ -114,8 +161,15 @@
 
     renderLessonText(worksheet);
     renderTabs(worksheet);
-    renderTopicNav(worksheet);
-    renderSections(worksheet);
+    if (isPracticeTab(activeTab)) {
+      els.practicePanel.hidden = false;
+      renderTopicNav(worksheet);
+      renderSections(worksheet);
+    } else {
+      els.practicePanel.hidden = true;
+      els.topicNav.innerHTML = "";
+      els.content.innerHTML = "";
+    }
     renderNavActive();
     clearPreview();
   }
@@ -124,7 +178,7 @@
     const lines = worksheet.lessonText || worksheet.lessonLines || [];
     const translations = worksheet.lessonTranslations || [];
     els.lessonLines.innerHTML = "";
-    els.lessonBox.style.display = lines.length || (worksheet.lessonImages || []).length ? "" : "none";
+    els.lessonBox.hidden = activeTab !== "lesson" || !hasLessonContent(worksheet);
     els.lessonBox.classList.toggle("hide-translation", !translationsVisible);
     els.toggleTranslation.textContent = translationsVisible ? "隐藏中文翻译" : "显示中文翻译";
     els.toggleTranslation.style.display = translations.length ? "" : "none";
@@ -201,22 +255,32 @@
 
   function renderTabs(worksheet) {
     const counts = getTypeCounts(worksheet);
-    els.practiceTabs.innerHTML = "";
-    practiceTypes.forEach((type) => {
+    const tabs = [
+      { id: "lesson", label: "课文", disabled: !hasLessonContent(worksheet) },
+      ...practiceTypes.map((type) => ({
+        ...type,
+        disabled: counts[type.id] === 0
+      }))
+    ];
+    els.mainTabs.innerHTML = "";
+    tabs.forEach((tab) => {
       const button = document.createElement("button");
       button.className = "tab-button";
       button.type = "button";
-      button.dataset.type = type.id;
-      button.textContent = `${type.label}（${counts[type.id]}）`;
-      button.classList.toggle("active", type.id === activeType);
-      button.disabled = counts[type.id] === 0;
+      button.dataset.tab = tab.id;
+      button.textContent = tab.label;
+      button.classList.toggle("active", tab.id === activeTab);
+      button.disabled = tab.disabled;
       button.addEventListener("click", () => {
-        activeType = type.id;
-        answersVisible = true;
+        activeTab = tab.id;
+        if (isPracticeTab(tab.id)) {
+          activeType = tab.id;
+          answersVisible = true;
+        }
         setHash();
         renderLesson();
       });
-      els.practiceTabs.appendChild(button);
+      els.mainTabs.appendChild(button);
     });
   }
 

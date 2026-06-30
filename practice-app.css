@@ -108,7 +108,7 @@ body {
   font-size: 15px;
 }
 
-.toolbar-actions {
+.practice-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -125,6 +125,10 @@ body {
   border: 1px solid #d9e1ec;
   border-radius: 7px;
   font-size: 13px;
+}
+
+.practice-actions .image-options {
+  flex: 1 1 360px;
 }
 
 .image-options label {
@@ -173,7 +177,11 @@ button:hover,
 }
 
 .hero {
+  position: sticky;
+  top: 48px;
+  z-index: 4;
   padding: 28px 30px 26px;
+  box-shadow: 0 10px 22px rgba(23, 32, 51, 0.08);
 }
 
 .hero h2 {
@@ -197,6 +205,10 @@ button:hover,
   border-radius: 7px;
   color: #5c4200;
   font-size: 14px;
+}
+
+.main-tabs {
+  margin-top: 18px;
 }
 
 .lesson-box {
@@ -319,6 +331,11 @@ button:hover,
   border-radius: 8px;
 }
 
+.practice-panel[hidden],
+.lesson-box[hidden] {
+  display: none;
+}
+
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -378,7 +395,7 @@ button:hover,
 .section {
   margin-top: 18px;
   overflow: hidden;
-  scroll-margin-top: 78px;
+  scroll-margin-top: 250px;
 }
 
 .section-header {

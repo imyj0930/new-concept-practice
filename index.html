@@ -19,23 +19,12 @@
     <section class="main-panel">
       <div class="toolbar">
         <strong id="toolbarTitle">专题练习</strong>
-        <div class="toolbar-actions">
-          <button id="toggleAnswers">隐藏网页答案</button>
-          <div class="image-options" aria-label="图片生成选项">
-            <label><input type="checkbox" id="genPractice" checked /> 练习图</label>
-            <label><input type="checkbox" id="genKnowledge" checked /> 带专题知识的练习图</label>
-            <label><input type="checkbox" id="genAnswer" checked /> 练习+专题知识+答案图</label>
-          </div>
-          <button class="primary" id="generateImages">生成所选图片</button>
-        </div>
       </div>
 
       <section class="hero">
         <h2 id="lessonTitle"></h2>
         <p class="meta" id="lessonSubtitle"></p>
-        <div class="notice">
-          左侧选择课程，右侧展示对应专题练习。所有课程共用同一套显示答案和生成图片逻辑，后续优化按钮效果会同步到全部课程。
-        </div>
+        <nav class="tabs main-tabs" id="mainTabs" aria-label="内容页签"></nav>
       </section>
 
       <section class="lesson-box" id="lessonBox">
@@ -46,18 +35,28 @@
         <div class="lesson-text" id="lessonLines"></div>
       </section>
 
-      <section class="lesson-controls">
-        <div class="tabs" id="practiceTabs" aria-label="练习类型"></div>
-        <nav class="topic-nav" id="topicNav" aria-label="专题快捷导航"></nav>
-      </section>
+      <div class="practice-panel" id="practicePanel">
+        <section class="lesson-controls">
+          <div class="practice-actions" aria-label="练习操作">
+            <button id="toggleAnswers" type="button">隐藏网页答案</button>
+            <div class="image-options" aria-label="图片生成选项">
+              <label><input type="checkbox" id="genPractice" checked /> 练习图</label>
+              <label><input type="checkbox" id="genKnowledge" checked /> 带专题知识的练习图</label>
+              <label><input type="checkbox" id="genAnswer" checked /> 练习+专题知识+答案图</label>
+            </div>
+            <button class="primary" id="generateImages" type="button">生成所选图片</button>
+          </div>
+          <nav class="topic-nav" id="topicNav" aria-label="专题快捷导航"></nav>
+        </section>
 
-      <div id="content"></div>
+        <div id="content"></div>
 
-      <section class="preview" id="preview">
-        <div class="preview-actions" id="downloadLinks"></div>
-        <p class="meta">如果浏览器拦截了自动下载，可以使用这里生成的下载链接。</p>
-        <div id="imagePreview"></div>
-      </section>
+        <section class="preview" id="preview">
+          <div class="preview-actions" id="downloadLinks"></div>
+          <p class="meta">如果浏览器拦截了自动下载，可以使用这里生成的下载链接。</p>
+          <div id="imagePreview"></div>
+        </section>
+      </div>
     </section>
   </main>
 
